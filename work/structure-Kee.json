@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "Keeper's cottage • porch, shutters and folded roof: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+    "hidden back-to-back faces: Keeper's cottage • porch, shutters and folded roof (27 pairs) - delete to save tris",
+    "asset lowest point z=1.8742 (not resting on ground plane z=0)"
+  ],
+  "ground_z": 1.8742,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+    {
+      "where": "Keeper's cottage • porch, shutters and folded roof",
+      "tri_pairs": 27
+    }
+  ],
+  "enclosed": [],
+  "objects": {
+    "Keeper's cottage • porch, shutters and folded roof": {
+      "verts": 2198,
+      "faces": 1646,
+      "tris": 3290,
+      "ngons": 0,
+      "boundary_edges": 6,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 276,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 11,
+      "uv_maps": 1,
+      "uv_oob_pct": 96.26,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 100.0,
+      "uv_coverage_pct": 100.0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "Old mill leat • stone arch: ~100.0% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+    "Old mill leat • stone arch: duplicate verts=128 loose verts=0",
+    "hidden back-to-back faces: Old mill leat • stone arch (70 pairs) - delete to save tris",
+    "asset lowest point z=-0.618 (not resting on ground plane z=0)"
+  ],
+  "ground_z": -0.618,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+    {
+      "where": "Old mill leat • stone arch",
+      "tri_pairs": 70
+    }
+  ],
+  "enclosed": [],
+  "objects": {
+    "Old mill leat • stone arch": {
+      "verts": 1221,
+      "faces": 939,
+      "tris": 1878,
+      "ngons": 0,
+      "boundary_edges": 288,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 128,
+      "islands": 87,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 4,
+      "uv_maps": 1,
+      "uv_oob_pct": 98.3,
+      "uv_zero_area_faces": 0,
+      "uv_overlap_pct": 100.0,
+      "uv_coverage_pct": 100.0
+    }
+  }
+}

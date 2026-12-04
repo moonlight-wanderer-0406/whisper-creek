@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#22382e"><title>林间浅溪 · Whisper Creek</title>
+<!-- STYLE -->
+<main id="stage">
+  <canvas id="creek" tabindex="0" aria-label="可交互的林间浅溪。拖动环视，滚轮缩放，方向键平移。"></canvas>
+  <header class="interface"><h1>林间浅溪</h1><span>Whisper Creek</span></header>
+  <nav class="times interface" aria-label="光照时段">
+    <button data-time="afternoon" aria-pressed="true">午后</button><button data-time="golden" aria-pressed="false">金色时刻</button><button data-time="blue" aria-pressed="false">蓝调</button><button data-time="night" aria-pressed="false">夜晚</button>
+  </nav>
+  <div id="load" role="status">正在打开溪谷…</div>
+  <nav class="views interface" aria-label="镜头">
+    <select id="view" aria-label="选择观景位置"><option value="creek">溪面</option><option value="stones">浅滩 · 11 秒</option><option value="arch">石拱</option><option value="cabin">小屋</option><option value="above">俯瞰</option></select>
+    <button id="tour" aria-pressed="false">漫游</button><button id="dof" aria-pressed="false">景深</button>
+    <button id="home" title="回到起始视角（R）" aria-label="回到起始视角">↺</button>
+  </nav>
+  <button id="hide" title="显示或隐藏控件（H）" aria-label="隐藏控件" aria-pressed="false">◉</button>
+  <p id="hint" class="interface">拖动环视　·　滚轮靠近</p>
+</main>
+<!-- SCRIPT -->
+</html>

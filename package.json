@@ -1,0 +1,1 @@
+{"name":"whisper-creek","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node source/build.mjs"},"dependencies":{"three":"0.180.0","esbuild":"0.25.12"}}

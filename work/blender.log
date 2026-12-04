@@ -1,0 +1,80 @@
+Info: Packed 7 file(s)
+Info: Saved as "Whisper Creek.blend"
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+17:37:50 | INFO: Starting glTF 2.0 export
+17:37:50 | INFO: Extracting primitive: Alder · form 1
+17:37:50 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Alder · form 2
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Alder · form 3
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Alder · form 4
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Alder · form 5
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Creek surface
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Far wooded ridge 1
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Far wooded ridge 2
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Far wooded ridge 3
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Flowering spires · 1
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Flowering spires · 2
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Wood sedge · 2
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Wood sedge · 1
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Wood sedge · 3
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Keeper's cottage • porch, shutters and folded roof
+17:37:50 | INFO: Primitives created: 11
+17:37:50 | INFO: Extracting primitive: Lady fern · 1
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Lady fern · 2
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Lady fern · 3
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Low alder • limb above the home camera
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Old mill leat • stone arch
+17:37:50 | INFO: Primitives created: 4
+17:37:50 | INFO: Extracting primitive: River pebble 3
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: River pebble 2
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: River pebble 4
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: River pebble 1
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Underwood · form 1
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Underwood · form 2
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Valley floor • gravel bed and rising banks
+17:37:50 | INFO: Primitives created: 2
+17:37:50 | INFO: Extracting primitive: Granite boulder 7
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 4
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 2
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 1
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 5
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 3
+17:37:50 | INFO: Primitives created: 1
+17:37:50 | INFO: Extracting primitive: Granite boulder 6
+17:37:50 | INFO: Primitives created: 1
+17:37:54 | INFO: Finished glTF 2.0 export in 4.54847264289856 s
+
+WROTE creek with 6380 placed objects and 55 water contacts
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

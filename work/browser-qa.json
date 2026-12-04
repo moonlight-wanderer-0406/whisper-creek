@@ -1,0 +1,24 @@
+{
+  "browser": "158.0.8127.89",
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "water_pixel_difference": [
+    21.088694889230094,
+    20.800561526650583,
+    22.150190831322657
+  ],
+  "creek_mean_frame_ms": 16.33,
+  "arch_mean_frame_ms": 13.21,
+  "errors": [],
+  "remote_requests": [],
+  "console_warnings": [],
+  "viewports": [
+    [
+      1366,
+      860
+    ],
+    [
+      390,
+      844
+    ]
+  ]
+}
